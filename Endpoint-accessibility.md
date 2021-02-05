@@ -108,7 +108,6 @@
 `GET /api/student_groups` |  | + | + | + |
 `GET /api/student_groups/{id}` |  | + | + | + |
 `GET /api/student_groups/{id}/homeworks` |  | + |  | + |
-`GET /api/student_groups/dates` |  |  | + | + |
 
 ---
 ## students
