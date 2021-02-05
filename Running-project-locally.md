@@ -33,26 +33,33 @@ In order to run the application you need to create and place *.env* files with t
 ```
 # dev local mySql connection string
 
-ConnectionStrings__DefaultConnection=server=localhost;port=3306;UserId=YOUR_ID;Password=YOUR_PASSWORD;database=soft;
+ConnectionStrings__DefaultConnection=server=localhost;port=3306;UserId=<YOUR_ID>;Password=<YOUR_PASSWORD>;database=soft;
 
 # dev local token
 
-AuthOptions__KEY=KEY
+AuthOptions__KEY=<JWT_SECRET_KEY>
 
-CredentialsSendersSettings__email=CRED_SENDER
+# email notifier account credentials
 
-CredentialsSendersSettings__password=CRED_SENDER_PASSWORD
+CredentialsSendersSettings__email=<CRED_SENDER_EMAIL>
+
+CredentialsSendersSettings__password=<CRED_SENDER_PASSWORD>
 ```
-Replace `YOUR_ID` and `YOUR_PASSWORD` with your own MySQL credentials. Also, check if your local MySQL instance runs on port specified in the connection string.
+Replace `<YOUR_ID>` and `<YOUR_PASSWORD>` with your own MySQL credentials. Also, check if your local MySQL instance runs on port specified in the connection string.
+
+Replace `<JWT_SECRET_KEY>` with a valid secret key value that is used to sign JWT on creation.
+
+Replace `<CRED_SENDER_EMAIL>` and `<CRED_SENDER_PASSWORD>` with valid credentials of email notification sender account.
 
 2. Location: `<RepositoryRootFolder>\CharlieBackend.AdminPanel\` Contents:
 ```
 # devlocalhost cookies key
 
- Cookies__SecureKey=SECRET_KEY
+ Cookies__SecureKey=<SECURE_KEY>
 ```
+Replace `<SECURE_KEY>` with a valid secure key value that is used for encryption/decryption of cookie data.
 
-**NOTE:** .env files contain no filename, only extension.
+**NOTE:** *.env* files contain no filename, only extension.
 
 ## Start project
 Make sure your local MySQL instnance is up and running.
