@@ -84,10 +84,12 @@
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `POST /api/schedules` |  |  | + | + |
-`GET /api/schedules` |  |  | + | + |
-`GET /api/schedules/{studentGroupId}/groupSchedule` |  |  | + | + |
-`PUT /api/schedules/{scheduleId}` |  |  | + | + |
-`DELETE /api/schedules/{scheduleId}` |  |  | + | + |
+`GET /api/schedules/{id}` |  |  | + | + |
+`POST /api/schedules/events` | + | + | + | + |
+`PUT /api/schedules/events/updateRange` |  |  | + | + |
+`PUT /api/schedules/events/{scheduledEventID}` |  |  | + | + |
+`PUT /api/schedules/eventOccurrences/{eventOccurrenceID}` |  |  | + | + |
+`DELETE /api/schedules/{eventOccurrenceID}` |  |  | + | + |
 
 ---
 ## secretaries
