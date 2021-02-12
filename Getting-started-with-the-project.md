@@ -21,6 +21,15 @@ Divide into subchapters and describe. Add ER-model
 ### mentors
 
 ## Project architecture
+The architecture of our project is multi-layered, each of which has its own responsibilities:
+The main layer of interaction is the API with which the client works
+Associated with him
+  * The main part of the project with
+*    * Data layer
+* *    Core level
+* *    Business logic level
+*   Admin panel
+*   Message sending microservices
 Brief description of project components and how they interact with each other:
 
 **PLACEHOLDER**
