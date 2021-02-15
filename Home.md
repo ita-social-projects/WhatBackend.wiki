@@ -5,4 +5,4 @@ Latest database diagram:
 * See [Running project locally](https://github.com/ita-social-projects/WhatBackend/wiki/Running-project-locally) for the detailed description of how to setup and run project on your local machine.
 * See [Endpoint accessibility](https://github.com/ita-social-projects/WhatBackend/wiki/Endpoint-accessibility) for information on what endpoints are accessible for each user role.
 * See [Guide for API deployment on Azure](https://github.com/ita-social-projects/WhatBackend/wiki/Guide-for-API-deployment-on-Azure) for the detailed guide on how to deploy project to Azure service.
-
+* [Schedule service description](https://github.com/ita-social-projects/WhatBackend/wiki/Schedule-service-overview). If any questions were not covered, feel free to add them to FAQ section.
