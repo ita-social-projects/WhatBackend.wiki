@@ -1,3 +1,9 @@
+## Table of content
+1. [General structure](#general-structure)
+1. [EventOccuranceStorageParser description](#EventOccuranceStorageParser-description)
+1. [Endpoint description](#Endpoint-description)
+1. [FAQ](#faq)
+
 ## General structure
 The user provides input for the events to be created automatically on the server and saved in the database.  
 Input is saved in the event_occurrence table with the occurrence pattern being parsed into `BigINT` data type by the `EventOccuranceStorageParser` class.  
