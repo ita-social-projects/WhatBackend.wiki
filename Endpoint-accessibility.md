@@ -1,4 +1,18 @@
-# Endpoints accessibility
+- [accounts](#accounts)
+- [attachments](#attachments)
+- [courses](#courses)
+- [dashboard](#dashboard)
+- [homeworks](#homeworks)
+- [homeworkstudent](#homeworkstudent)
+- [imports](#imports)
+- [lessons](#lessons)
+- [mentors](#mentors)
+- [schedules](#schedules)
+- [secretaries](#secretaries)
+- [student_groups](#student_groups)
+- [students](#students)
+- [themes](#themes)
+---
 
 ## accounts
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
@@ -46,6 +60,15 @@
 `POST /api/homeworks` |  | + |  | + |
 `GET /api/homeworks/{id}` | + | + |  | + |
 `PUT /api/homeworks/{id}` |  | + |  | + |
+
+---
+## homeworkstudent
+&#32; | Student | Mentor | Secretary | Admin | NotAssigned
+----- | :-----: | :----: | :-------: | :---: | :--:
+`POST /api/homeworkstudent` | + |  |  |  |
+`GET /api/homeworkstudent` | + |  |  |  |
+`GET /api/homeworkstudent/{homeworkId}` |  | + |  |  |
+`PUT /api/homeworkstudent/{id}` | + |  |  |  |
 
 ---
 ## imports
