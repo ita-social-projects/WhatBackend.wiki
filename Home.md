@@ -1,5 +1,5 @@
 Latest database diagram:
-[1/27/2021_What_EER_Diagram](https://user-images.githubusercontent.com/55288484/106032876-b5d90300-60d9-11eb-92f6-fd4d9bf8b3ce.jpg)
+[16/02/2021 WHAT Db Diagram](https://user-images.githubusercontent.com/38729881/108233406-6cb22700-714c-11eb-94e8-aa22785a8309.png)
 
 * In order to get a general overview of the project, see [Getting started with the project](https://github.com/ita-social-projects/WhatBackend/wiki/Getting-started-with-the-project) wiki page.
 * See [Running project locally](https://github.com/ita-social-projects/WhatBackend/wiki/Running-project-locally) for the detailed description of how to setup and run project on your local machine.
