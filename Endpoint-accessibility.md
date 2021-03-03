@@ -42,6 +42,7 @@
 `GET /api/courses/isActive` | + | + | + | + |
 `PUT /api/courses/{id}` |  |  | + | + |
 `DELETE /api/courses/{id}` |  |  | + | + |
+`PATCH /api/courses/{id}` |  |  | + | + |
 
 ---
 ## dashboard
@@ -100,6 +101,7 @@
 `GET /api/mentors/{id}/groups` |  | + | + | + |
 `GET /api/mentors/{id}/courses` |  | + | + | + |
 `DELETE /api/mentors/{id}` |  |  | + | + |
+`PATCH /api/mentors/{id}` |  |  | + | + |
 `GET /api/mentors/{id}/lessons` |  | + | + | + |
 
 ---
@@ -123,6 +125,7 @@
 `GET /api/secretaries/active` |  |  | + | + |
 `PUT /api/secretaries/{secretaryId}` |  |  |  | + |
 `DELETE /api/secretaries/{secretaryId}` |  |  |  | + |
+`PATCH /api/secretaries/{secretaryId}` |  |  |  | + |
 
 ---
 ## student_groups
@@ -146,6 +149,7 @@
 `GET /api/students/{id}/groups` |  | + | + | + |
 `PUT /api/students/{studentId}` |  |  | + | + |
 `DELETE /api/students/{id}` |  | + | + | + |
+`PATCH /api/students/{id}` |  | + | + | + |
 `POST /api/students/lessons` | + |  |  |  |
 
 ---
