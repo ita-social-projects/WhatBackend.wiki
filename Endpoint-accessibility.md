@@ -146,6 +146,7 @@
 `GET /api/students/{id}/groups` |  | + | + | + |
 `PUT /api/students/{studentId}` |  |  | + | + |
 `DELETE /api/students/{id}` |  | + | + | + |
+`POST /api/students/lessons` | + |  |  |  |
 
 ---
 ## themes
