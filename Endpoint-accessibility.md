@@ -114,6 +114,7 @@
 `POST /api/schedules/events` | + | + | + | + |
 `PUT /api/schedules/events/updateRange` |  |  | + | + |
 `PUT /api/schedules/events/{scheduledEventID}` |  |  | + | + |
+`GET /api/schedules/events/{scheduledEventID}` |  |  | + | + |
 `PUT /api/schedules/eventOccurrences/{eventOccurrenceID}` |  |  | + | + |
 `DELETE /api/schedules/{eventOccurrenceID}` |  |  | + | + |
 
