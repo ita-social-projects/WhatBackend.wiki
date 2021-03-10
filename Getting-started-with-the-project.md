@@ -4,7 +4,7 @@
 * [Project architecture](#Project-architecture)
 * [Project structure](#Project-structure)
 * [Interacting with endpoints](#Interacting-with-endpoints)
-* [Authentication & authorization](#Authentication-&-authorization)
+* [Authentiphication & authorization](#Authentiphication-&-authorization)
 * [Useful links](#Useful-links)
 ---
 ## Introduction
@@ -95,7 +95,7 @@ See [wiki page](https://github.com/ita-social-projects/what-front/wiki/Endpoints
 
 **PLACEHOLDER**
 
-## Authentication & authorization
+## Authentiphication & authorization
 
     To log in to the app you should open Swagger and in the “Account” section choose first request (path “/api/accounts/auth”) and pass email and password (remember, that in the table accounts in the column ‘password’ we store encrypted passwords and you can’t use them). 
 If you passed the wrong parameters you'll get error 401 “Incorrect credential, please, try again”. In case of successful operation you’ll get code 200 and information about your account. 
