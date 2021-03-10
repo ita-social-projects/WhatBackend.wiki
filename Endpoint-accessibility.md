@@ -118,6 +118,7 @@
 `PUT /api/schedules/eventOccurrences/{eventOccurrenceID}` |  |  | + | + |
 `GET /api/schedules/event-occurrences` |  |  | + | + |
 `DELETE /api/schedules/{eventOccurrenceID}` |  |  | + | + |
+`DELETE /api/schedules/events/{scheduledEventID}` |  |  | + | + |
 
 ---
 ## secretaries
