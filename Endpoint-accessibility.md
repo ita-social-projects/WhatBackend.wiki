@@ -116,6 +116,7 @@
 `PUT /api/schedules/events/{scheduledEventID}` |  |  | + | + |
 `GET /api/schedules/events/{scheduledEventID}` |  |  | + | + |
 `PUT /api/schedules/eventOccurrences/{eventOccurrenceID}` |  |  | + | + |
+`GET /api/schedules/event-occurrences` |  |  | + | + |
 `DELETE /api/schedules/{eventOccurrenceID}` |  |  | + | + |
 
 ---
