@@ -87,6 +87,7 @@
 `GET /api/lessons` |  | + | + | + |
 `POST /api/lessons/assign` |  |  | + | + |
 `PUT /api/lessons/{id}` |  | + |  | + |
+`GET /api/lessons/{id}` | + | + | + | + |
 
 ---
 ## mentors
