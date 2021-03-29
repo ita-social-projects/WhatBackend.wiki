@@ -41,27 +41,15 @@ The solution consists of the following projects:
 
 ![solution-structure](https://user-images.githubusercontent.com/38729881/110551011-6ad0f780-813d-11eb-9899-2339af205089.png)
 
-* **CharlieBackend.Core** is a project that stores core elements of the application such as entities, DTOs and models.
-    * project type: class library
-    * references to other projects: none
-* **CharlieBackend.Data** is a project that stores: application's database context, configurations for all of the entities, and repositories that provide access to database interaction operations (including basic CRUD operations).
-    * project type: class library
-    * references to other projects: CharlieBackend.Core
-* **CharlieBackend.Business** is a project that stores business logic services (both interfaces and their implementations).
-    * project type: class library
-    * references to other projects: CharlieBackend.Core, CharlieBackend.Data
-* **CharlieBackend.Api** is a ASP<span>.</span>NET Core Web API project that is responsible for handling HTTP requests.
-    * project type: web application
-    * references to other projects: CharlieBackend.Core, CharlieBackend.Business, CharlieBackend.Root
-* **CharlieBackend.Root** is a composition root project for dependency injection.
-    * project type: class library
-    * references to other projects: CharlieBackend.Business, CharlieBackend.Data
-* **CharlieBackend.Api.UnitTest** is a project that stores unit tests.
-    * project type: unit test project
-    * references to other projects: CharlieBackend.Core, CharlieBackend.Business, CharlieBackend.Data
-* **CharlieBackend.AdminPanel** is a ASP<span>.</span>NET Core MVC project that provides admin-specific UI for application's administrator.
-    * project type: web application
-    * references to other projects: CharlieBackend.Core
+Name | Type | Description | References to other projects
+---- | :--: | ----------- | :--------------------------:
+**CharlieBackend.Core** | class library | Is a project that stores core elements of the application such as entities, DTOs and models. | none
+**CharlieBackend.Data** | class library | Is a project that stores: application's database context, configurations for all of the entities, and repositories that provide access to database interaction operations (including basic CRUD operations). | CharlieBackend.Core
+**CharlieBackend.Business** | class library | Is a project that stores business logic services (both interfaces and their implementations). | CharlieBackend.Core, CharlieBackend.Data
+**CharlieBackend.Api** | web application | Is a ASP<span>.</span>NET Core Web API project that is responsible for handling HTTP requests. | CharlieBackend.Core, CharlieBackend.Business, CharlieBackend.Root
+**CharlieBackend.Root** | class library | Is a composition root project for dependency injection. | CharlieBackend.Business, CharlieBackend.Data
+**CharlieBackend.Api.UnitTest** | unit test project | Is a project that stores unit tests. | CharlieBackend.Core, CharlieBackend.Business, CharlieBackend.Data
+**CharlieBackend.AdminPanel** | web application | Is a ASP<span>.</span>NET Core MVC project that provides admin-specific UI for application's administrator. | CharlieBackend.Core
 
 ### Targeted framework
 Currently all of the projects are targeting [.NET Core 3.1](https://dotnet.microsoft.com/download/dotnet/3.1)
