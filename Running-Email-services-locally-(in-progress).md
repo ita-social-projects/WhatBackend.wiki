@@ -59,7 +59,8 @@ Make sure your local API and MySQL instances is up and running.
 In this step run both 'EmailRenderService` and 'EnailSendingService'. 
 
 Currently notification process is used only to notify user of account when:
-* 1.New account is registred.
-* 1.Account's role have been assigned.
-* 1.Account's password is reset.
+* New account is registred.
+* Account's role have been assigned.
+* Account's password is reset.
+
 Try to use any of those commands using Swagger or Postman to ensure services are working correctly.
