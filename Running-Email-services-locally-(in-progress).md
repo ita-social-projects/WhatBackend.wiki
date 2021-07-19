@@ -7,7 +7,6 @@ Required steps:
 ## Install software
 Our messaging services run on RabbitMQ message broker and thus following software is required to be installed:
 * [RabbitMQ](https://www.rabbitmq.com/download.html)
-RabbitMQ in its turn requires Erlang OTP to function
 * [Erlang](https://www.erlang.org/downloads)
 
 ## Add .env files
@@ -60,7 +59,7 @@ Make sure your local API and MySQL instances is up and running.
 In this step run both 'EmailRenderService` and 'EnailSendingService'. 
 
 Currently notification process is used only to notify user of account when:
-1.New account is registred.
-1.Account's role have been assigned.
-1.Account's password is reset.
+* 1.New account is registred.
+* 1.Account's role have been assigned.
+* 1.Account's password is reset.
 Try to use any of those commands using Swagger or Postman to ensure services are working correctly.
