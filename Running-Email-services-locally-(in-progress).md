@@ -27,7 +27,7 @@ In order to run them you need to create and place *.env* files with the followin
 
 # dev remote rabitmq connection string
 
-ConnectionStrings__RabbitMQ=host=kangaroo.rmq.cloudamqp.com;virtualHost=cfhrvrrt;username=cfhrvrrt;password=yYvcHUcFxTsHGm51j4GtpA3mFguNv065;prefetchcount=1
+ConnectionStrings__RabbitMQ=host=kangaroo.rmq.cloudamqp.com;virtualHost=[USERNAME];username=[USERNAME];password=[PASSWORD];prefetchcount=1
 ```
 
 2. Email Sending Project: 
@@ -41,15 +41,15 @@ Location: `<RepositoryRootFolder>\WhatBackend.EmailSendingService\WhatBackend.Em
 
 # dev local mySql connection string
 
-ConnectionStrings__RabbitMQ=host=kangaroo.rmq.cloudamqp.com;virtualHost=cfhrvrrt;username=cfhrvrrt;password=yYvcHUcFxTsHGm51j4GtpA3mFguNv065
+ConnectionStrings__RabbitMQ=host=kangaroo.rmq.cloudamqp.com;virtualHost=[USER];username=[USER];password=[PASSWORD]
 
 # dev local token
 
-AuthOptions__KEY=mysupersecret_secretkey!123
+AuthOptions__KEY=[KEY]
 
-SendersSettings__email=WHATNotification@gmail.com
+SendersSettings__email=[EMAIL]
 
-SendersSettings__password=Password_21
+SendersSettings__password=[PASSWORD]
 ```
 You may replace SendersSettings__email and SendersSettings__password with a valid credentials of your email account with lowered security settings(SMTP requires this to be able to log in).
 
