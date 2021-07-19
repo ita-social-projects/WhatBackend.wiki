@@ -56,7 +56,7 @@ You may replace SendersSettings__email and SendersSettings__password with a vali
 **NOTE:** *.env* files contain no filename, only extension.
 
 ## Start project
-Make sure your local API and MySQL instances is up and running.
+Make sure your local API and MySQL instances are up and running.
 
 In this step run both 'EmailRenderService` and 'EnailSendingService'. 
 
