@@ -17,6 +17,7 @@ In order to run them you need to create and place *.env* files with the followin
 
 1. Email Render Project:
  Location: `<RepositoryRootFolder>\WhatBackend.EmailRenderService\WhatBackend.EmailRenderService\`
+
  Contents:
 ```
 
@@ -31,6 +32,7 @@ ConnectionStrings__RabbitMQ=host=kangaroo.rmq.cloudamqp.com;virtualHost=cfhrvrrt
 
 2. Email Sending Project: 
 Location: `<RepositoryRootFolder>\WhatBackend.EmailSendingService\WhatBackend.EmailSendingService\`
+
  Contents:
 ```
 # do not commit this file to VCS
