@@ -99,7 +99,7 @@ SELECT B.Title, B.Year,
        STRING_AGG(A.Name, ',') AS [Author(s)]
 FROM Books B, Authors A, BooksAuthors BA
 WHERE B.ID = BA.BookID AND A.ID = BA.AuthorID
-GROUP BY B.Title,
+GROUP BY B.Title, B.Year
 ```
 # References
 * https://www.sqlstyle.guide/
