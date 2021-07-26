@@ -105,3 +105,4 @@ GROUP BY B.Title, B.Year
 * https://www.sqlstyle.guide/
 * https://oracle.readthedocs.io/en/latest/sql/basics/style-guide.html
 * https://raw.githubusercontent.com/microsoft/sql-server-samples/master/samples/databases/northwind-pubs/instnwnd.sql
+* Joe Celko's SQL Programming Style
