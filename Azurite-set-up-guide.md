@@ -30,7 +30,9 @@ DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02x
 This will set up all applications in WHAT project to use predefined default credentials in Azurite local storage.
 # Testing Azurite (optional)
 1. Run the API, then authorize in Swagger and upload several attachments using any suitable method (add avatar, for example). These newly added files will be stored in Azurite directory.
-2. Create an empty .NET console application and add the following code:
+2. Create an empty .NET console application.
+3. Add Azure.Storage.Blobs package via NuGet Package Manager.
+4. Add the following code:
 ```
 using System;
 using Azure.Storage.Blobs;
