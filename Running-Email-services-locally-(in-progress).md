@@ -53,6 +53,8 @@ SendersSettings__password=[PASSWORD]
 ```
 You may replace SendersSettings__email and SendersSettings__password with a valid credentials of your email account with lowered security settings(SMTP requires this to be able to log in).
 
+In case you want to use localhost instead of currently used remote host, replace connection string with ConnectionStrings__RabbitMQ=host=localhost.
+
 **NOTE:** *.env* files contain no filename, only extension.
 
 ## Start project
