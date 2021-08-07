@@ -6,6 +6,10 @@ Mentor = 2,
 Admin = 4,
 Secretary = 8
 ```
+### Endpoint for grant and revoke roles
+* `PUT /api/accounts/role/grant`
+* `PUT /api/accounts/role/revoke`
+
 ***
 * When you create account it gets role **NotAssigned**.
 * Account can be assign role of **Student**, **Mentor** or **Secretary**. After assigning it will gets one of roles. 
@@ -28,7 +32,3 @@ It enum has extension methods for using
 
 ### Why better use these extension methods?
 Because this way you avoid a lot of checks and avoid potential exceptions
-
-### Endpoint for grant and revoke roles
-* `PUT /api/accounts/role/grant`
-* `PUT /api/accounts/role/revoke`
