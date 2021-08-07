@@ -23,8 +23,8 @@ It enum has extension methods for using
 * method `bool UserRole.Is(UserRole checkingRole)` checks is this role has flag of checking role
 * method `bool UserRole.IsNotAssigned()` checks is this role not assigned
 * method `bool UserRole.IsAdmin()` checks is this role admin
-* method `Task<bool> Account.SetAccountRoleAsync(UserRole role)` try grant role to account and return bool result of it 
-* method `Task<bool> Account.RemoveAccountRoleAsync(UserRole role)` try revoke role to account and return bool result of it 
+* method `Task<bool> Account.SetAccountRoleAsync(UserRole role)` tries grant role to account and return bool result of it 
+* method `Task<bool> Account.RemoveAccountRoleAsync(UserRole role)` tries revoke role to account and return bool result of it 
 
 ### Why better use these extension methods?
 Because this way you avoid a lot of checks and avoid potential exceptions
