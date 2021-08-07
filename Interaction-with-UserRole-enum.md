@@ -6,10 +6,6 @@ Mentor = 2,
 Admin = 4,
 Secretary = 8
 ```
-### Endpoint for grant and revoke roles
-* `PUT /api/accounts/role/grant`
-* `PUT /api/accounts/role/revoke`
-
 ***
 * When you create account it gets role **NotAssigned**.
 * Account can be assign role of **Student**, **Mentor** or **Secretary**. After assigning it will gets one of roles. 
@@ -22,6 +18,10 @@ Secretary = 8
 * You can revoke only one role in one pass.
 * If account has only one role you can't remove it.
 ***
+### Endpoint for grant and revoke roles
+* `PUT /api/accounts/role/grant`
+* `PUT /api/accounts/role/revoke`
+
 ### All roles is byte enum flags
 It enum has extension methods for using
 * method `bool UserRole.Is(UserRole checkingRole)` checks is this role has flag of checking role
