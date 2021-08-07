@@ -22,6 +22,8 @@ Secretary = 8
 * `PUT /api/accounts/role/grant`
 * `PUT /api/accounts/role/revoke`
 
+***
+
 ### All roles is byte enum flags
 It enum has extension methods for using
 * method `bool UserRole.Is(UserRole checkingRole)` checks is this role has flag of checking role
