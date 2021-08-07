@@ -28,3 +28,7 @@ It enum has extension methods for using
 
 ### Why better use these extension methods?
 Because this way you avoid a lot of checks and avoid potential exceptions
+
+### Endpoint for grant and revoke roles
+* `/api/accounts/role/grant`
+* `/api/accounts/role/revoke`
