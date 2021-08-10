@@ -18,13 +18,15 @@
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `POST /api/accounts/auth` | + | + | + | + | +
+`PUT /api/accounts/role/grant` |  |  |  | + |
+`PUT /api/accounts/role/revoke` |  |  |  | + |
 `POST /api/accounts/reg` | + | + | + | + | +
 `GET /api/accounts` |  |  |  | + |
 `GET /api/accounts/NotAssigned` |  |  | + | + |
 `PUT /api/accounts/password` | + | + | + | + |
 `POST /api/accounts/password/forgot` | + | + | + | + | +
 `POST /api/accounts/password/reset/{guid}` | + | + | + | + | +
-
+ 
 ---
 ## attachments
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
