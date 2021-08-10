@@ -25,10 +25,12 @@ Returns .xlsx file with sheets for every analytics (separate sheets for marks an
 2. (optional) In body you can mention: "startDate", "finishtDate" is param to filter learning period of students group.
 3. "includeAnalytics": ["AverageStudentMark", "AverageStudentVisits"] have to receive params for data to return.
 Returns .xlsx file with student`s data.
+
 ![](https://github.com/Vso1o/Images/blob/master/4SingleStudentResult.jpg)
 ## /api/exports/studentGroupResults/{courseId}
 1. "studentId" - id of student.
 2. (optional) In body you can mention: "startDate", "finishtDate" is param to filter learning period of students group.
 3. "includeAnalytics": ["AverageStudentGroupMark", "AverageStudentGroupVisitsPercentage"] have to receive params for data to return 
 Returns .xlsx file with group`s data.
+
 ![](https://github.com/Vso1o/Images/blob/master/5StudentGroupResult.jpg)
