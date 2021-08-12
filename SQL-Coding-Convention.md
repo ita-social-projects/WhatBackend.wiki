@@ -86,7 +86,7 @@ Although using Hungarian notation is usually seen as a bad practice, some prefix
 
 `SP_AddBook`
 
-**IDX_** _(index)_
+**IX_** _(index)_
 
 `IDX_BookTitle`
 # Query Syntax
