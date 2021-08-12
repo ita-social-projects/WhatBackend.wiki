@@ -95,11 +95,22 @@ All keywords must be put in uppercase. Do not use abbreviated keywords.
 Try to keep only one meaningful part of SQL expression per line and line up code with spaces:
 
 ```
-SELECT B.Title, B.Year,
-       STRING_AGG(A.Name, ',') AS [Author(s)]
-FROM Books B, Authors A, BooksAuthors BA
-WHERE B.ID = BA.BookID AND A.ID = BA.AuthorID
-GROUP BY B.Title, B.Year
+-- Table `AttachmentsOfHomeworksFromStudents`
+
+DROP TABLE IF EXISTS `AttachmentsOfHomeworksFromStudents`;
+
+CREATE TABLE IF NOT EXISTS `AttachmentsOfHomeworksFromStudents` (
+    `ID`                       BIGINT UNSIGNED    NOT NULL     AUTO_INCREMENT,
+    `AttachmentID`             BIGINT UNSIGNED    NOT NULL,
+    `HomeworkFromStudentID`    BIGINT UNSIGNED    NOT NULL,
+
+    CONSTRAINT    `PK_AttachmentOfHomeworkFromStudent`    PRIMARY KEY (`ID`),
+    CONSTRAINT    `FK_Attachment`                         FOREIGN KEY (`AttachmentID`)             REFERENCES `Attachments` (`ID`),
+    CONSTRAINT    `FK_HomeworkFromStudent`                FOREIGN KEY (`HomeworkFromStudentID`)    REFERENCES `HomeworksFromStudents` (`ID`),
+
+    INDEX    `IX_HomeworkFromStudent`    (`HomeworkFromStudentID` ASC),
+    INDEX    `IX_Attachment`             (`AttachmentID` ASC)
+);
 ```
 # References
 * https://www.sqlstyle.guide/
