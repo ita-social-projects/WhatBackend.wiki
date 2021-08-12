@@ -88,7 +88,7 @@ Although using Hungarian notation is usually seen as a bad practice, some prefix
 
 **IX_** _(index)_
 
-`IDX_BookTitle`
+`IX_BookTitle`
 # Query Syntax
 All keywords must be put in uppercase. Do not use abbreviated keywords.
 
