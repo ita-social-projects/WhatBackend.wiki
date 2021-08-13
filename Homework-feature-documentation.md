@@ -110,8 +110,8 @@ Evaluation will be moved into **mark** table.
 ## What to do?
 
 ### STEP 1:  Change database
--	Cut columns student_mark and comment from visit table.
--	Add column mark_id into the table mark.
+-      Cut columns student_mark and comment from visit table.
+-      Add column mark_id into the table mark.
 
 ### STEP 2:  Change endpoints
 -      Update connected endpoints
