@@ -10,7 +10,7 @@ Each homework is related to the lesson. This way, when you evaluate homework_fro
 -	logically, homework grading has nothing to do with visits
 
 # Part 2. Homework mark and comment from mentor
-![Adding comment and mark](https://user-images.githubusercontent.com/72625589/128677811-0179f898-6a21-490a-abe9-d6953e991ac9.png)
+![Adding comment and mark](https://user-images.githubusercontent.com/72625589/129356745-d96daea7-38c2-4c90-bcb1-077fc8e10ee1.png)
 ## What will change?
 
 Mark for the homework and comment from mentor will be in homework_from_student table.
@@ -46,7 +46,7 @@ Mark for the homework and comment from mentor will be in homework_from_student t
 -	    It will be implemented in PART 3.
 
 # Part 3. History of homework sending
-![Adding versions](https://user-images.githubusercontent.com/72625589/128677831-63c1ecae-ab13-4665-8ce6-ee5aa5dfe7b1.png)
+![Adding versions](https://user-images.githubusercontent.com/72625589/129356998-37f3227c-29b9-4a5f-af6c-6adca70495dd.png)
 
 ## What will change?
 
