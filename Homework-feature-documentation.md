@@ -100,7 +100,7 @@ Now about column is_sent in table homework_from_student. Imagine situation: “S
 ####	?? GET /api/homeworkstudent/{homeworkId} (Gets student homework for Mentor by homework id)
 -	    Add fields comment and mark to HomeworkStudentDto
 
-# Part 4. History of homework sending
+# Part 4. Visit Evaluation
 ![Adding versions](https://user-images.githubusercontent.com/72625589/129358697-f488981f-afe7-4095-8add-5b3770c25e19.png)
 
 ## What will change?
