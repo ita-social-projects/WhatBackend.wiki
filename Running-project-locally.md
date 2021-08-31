@@ -13,16 +13,16 @@ In order to run a project on your local machine, these software is required to b
 * [MySQL 8.0.2X](https://dev.mysql.com/downloads/installer/)
 
 ## Clone repository
-Clone this repository using your IDE or `git clone` command.
+Clone this repository using your IDE or `git clone` command. You need to clone branch `dev`.
 
 ## Run scripts to create and seed database
-This Web API project uses MySQL database as a data storage. In order to create and seed database with initial data you are required to run 2 SQL scripts in the following order:
-1. generate_database.sql
-2. final_script_with_data.sql
+This Web API project uses MySQL database as a data storage. In order to create and seed database with initial data you are required to run SQL scripts in the following order:  `1_[name_of_script]`, `2_[name_of_script]`, `...`, `n_[name_of_script]`.
 
-Both scripts are located in the corresponding folder: `<RepositoryRootFolder>\scripts\`
+All scripts are located in the corresponding folder: `<RepositoryRootFolder>\scripts\`
 
-**NOTE:** Before running the scripts, make sure there is no database named `soft` in your local instance of MySQL.
+**NOTE:** Before running the scripts, make sure there is no database named `Soft` in your local instance of MySQL.
+
+**NOTE:** To deal with MySQL use `MySQL Workbench 8.0 CE` or later versions of this application.
 
 ## Add .env files
 This Web API application uses [DotNetEnv](https://github.com/tonerdo/dotnet-env) library and reads environment variables from *.env* files.
@@ -34,6 +34,8 @@ In order to run the application you need to create and place *.env* files with t
 # dev local mySql connection string
 
 ConnectionStrings__DefaultConnection=server=localhost;port=3306;UserId=<YOUR_ID>;Password=<YOUR_PASSWORD>;database=soft;
+ConnectionStrings__RabbitMQ=<RABBIT_MQ_CONNECTION_STRING>
+ConnectionStrings__AzureBlobsAccessKey=<AZURE_BLOBS_ACCESS_KEY_CONNECTION_STRING>
 
 # dev local token
 
@@ -51,6 +53,12 @@ Replace `<JWT_SECRET_KEY>` with a valid secret key value that is used to sign JW
 
 Replace `<CRED_SENDER_EMAIL>` and `<CRED_SENDER_PASSWORD>` with valid credentials of email notification sender account.
 
+Replace `<RABBIT_MQ_CONNECTION_STRING>` and `<AZURE_BLOBS_ACCESS_KEY_CONNECTION_STRING>` with valid connection strings.
+
+**NOTE:** *.env* files contain no filename, only extension.
+
+**NOTE:** You can find out the correct data to fill out from your teammates, mentor or technical expert.
+
 2. Location: `<RepositoryRootFolder>\CharlieBackend.AdminPanel\` Contents:
 ```
 # devlocalhost cookies key
@@ -60,6 +68,8 @@ Replace `<CRED_SENDER_EMAIL>` and `<CRED_SENDER_PASSWORD>` with valid credential
 Replace `<SECURE_KEY>` with a valid secure key value that is used for encryption/decryption of cookie data.
 
 **NOTE:** *.env* files contain no filename, only extension.
+
+**NOTE:** You can find out the correct data to fill out from your teammates, mentor or technical expert.
 
 ## Start project
 Make sure your local MySQL instnance is up and running.
