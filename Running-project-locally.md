@@ -90,3 +90,8 @@ Run CLI script `run-localhost-what-api.cmd` that starts the main application. Th
 Both CLI scripts are located inside `<RepositoryRootFolder>\cli_scripts\` folder.
 
 In case of a successful application run you should receive Login page of admin panel.
+
+## Deploying in Azurite
+
+Azurite is an emulator for local Azure Storage development.
+You can find instructions how to deploy your application in Azurite at [Azurite setup guide](https://github.com/ita-social-projects/WhatBackend/wiki/Azurite-setup-guide).
