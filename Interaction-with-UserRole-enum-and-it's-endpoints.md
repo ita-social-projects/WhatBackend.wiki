@@ -12,6 +12,7 @@ Secretary = 8
 * You can grant to role of account other roles.
 * You can't grant role to account if it already has this role. For example if account has role of **Mentor** you can append role of **Student** or **Secretary** but can't append role of **Mentor**.
 * You can't grant role of **Admin** or role **NotAssigned**.
+* You can't grant role to **Admin** or to **NotAssigned** account.
 * You can grant only one role in one pass.
 * After your granting of role account will be added to list of this role.
 * You can revoke roles.
