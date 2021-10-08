@@ -8,9 +8,9 @@
 
    `dotnet build`
 3. Create report
-
+```
    `coverlet  route to the main project dll --target "dotnet" --targetargs "test --no-bulid"`
-
+```
 e.g.
 
 ```
