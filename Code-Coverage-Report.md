@@ -13,5 +13,7 @@
 
 e.g.
 
+```
 `coverlet WhatBackend\CharlieBackend.Api\bin\Debug\netcoreapp3.1\CharlieBackend.Api.dll --target "dotnet" --targetargs "test --no-bulid"`
+```
 
