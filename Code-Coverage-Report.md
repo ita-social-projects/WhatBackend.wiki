@@ -1,4 +1,4 @@
-#Report 1
+# Report 1
 
 **Simple report to have basic numbers about code coverage**
 1. Use PowerShell to install Coverlet Console
