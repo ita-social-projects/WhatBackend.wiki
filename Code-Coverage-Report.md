@@ -11,7 +11,7 @@
    ```
    `coverlet  route to the main project dll --target "dotnet" --targetargs "test --no-bulid"`
    ```
-e.g.
+   e.g.
    ```
    `coverlet WhatBackend\CharlieBackend.Api\bin\Debug\netcoreapp3.1\CharlieBackend.Api.dll --target "dotnet" --targetargs "test --no-bulid"`
    ```
