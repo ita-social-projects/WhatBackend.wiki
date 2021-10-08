@@ -4,6 +4,11 @@
 1. Use PowerShell to install Coverlet Console
 
    `dotnet tool install -g coverlet.console`
-3. Build the project 
+2. Build the project 
 
    `dotnet build`
+3. Create report
+   `coverlet  route to the main project dll --target "dotnet" --targetargs "test --no-bulid"`
+e.g.
+`coverlet WhatBackend\CharlieBackend.Api\bin\Debug\netcoreapp3.1\CharlieBackend.Api.dll --target "dotnet" --targetargs "test --no-bulid"`
+
