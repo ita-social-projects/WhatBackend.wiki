@@ -2,6 +2,6 @@
 1. Use PowerShell to install Coverlet Console
 
    `dotnet tool install -g coverlet.console`
-3. Execute the following command to install Azurite
+3. Build the project 
 
-    `npm install -g azurite`
+   `dotnet build`
