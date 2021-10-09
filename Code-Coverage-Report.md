@@ -42,7 +42,7 @@ For some cases basic numbers may be enough for you but if you want to have more 
    ```
    reportgenerator -reports:"C:\Users\maksy\source\repos\WhatBackend\CharlieBackend.Api.UnitTes\TestResults\f904c22b-d1a5-4473-8c08-3bf1f0b2b440\coverage.cobertura.xml" -targetdir:"coverageresults" -reporttypes:Html
    ```
-8. Go To coverageresults folder and open Index.html
+8. Go To coverageresults folder and open Index.html.
 If everything is done correctly you will have such kind of report
 
 ![test](https://github.com/maksymiu4e/pictures/blob/main/report%202.png)
@@ -54,8 +54,9 @@ There are two ways of doing that:
    `[ExcludeFromCodeCoverage]`
 2. Add a statement to the script at step 3
    `--exclude "[*]CharlieBackend.Panel*"`
-(in this case whole CharlieBackend.Panel namespace will be excluded).
+(in this case whole CharlieBackend.Panel namespace will be excluded)
 # WHAT project Code Coverage Report
 
 **Report is valid for 09.10.2021**
-[re](https://drive.google.com/drive/folders/1Ec9FOLcgwXXwHNY4jpYPWoU843TpKyJW?usp=sharing)
+
+[WHAT Report](https://docs.google.com/presentation/d/150SDmWptQV4CZmPMeBUvhCCJu2DLYnga/edit?usp=sharing&ouid=107663181232848035988&rtpof=true&sd=true)
