@@ -55,3 +55,7 @@ There are two ways of doing that:
 2. Add a statement to the script at step 3
    `--exclude "[*]CharlieBackend.Panel*"`
 (in this case whole CharlieBackend.Panel namespace will be excluded).
+# WHAT project Code Coverage Report
+
+**Report is valid for 09.10.2021**
+[re](https://drive.google.com/drive/folders/1Ec9FOLcgwXXwHNY4jpYPWoU843TpKyJW?usp=sharing)
