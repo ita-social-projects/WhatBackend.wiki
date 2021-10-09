@@ -16,4 +16,4 @@
    `coverlet WhatBackend\CharlieBackend.Api\bin\Debug\netcoreapp3.1\CharlieBackend.Api.dll --target "dotnet" --targetargs "test --no-bulid"`
    ```
 
-![test](https://drive.google.com/file/d/1wpAjboGyMp8pBXQAQGd8JsEHbf-D4CWx/view?usp=sharing)
+![test](https://github.com/maksymiu4e/pictures/blob/main/Screenshot%202021-10-08%20152827.png)
