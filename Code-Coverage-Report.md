@@ -7,7 +7,7 @@
 2. Build the project 
 
    `dotnet build`
-3. Create report
+3. Create a report
    ```
    coverlet  route to the main project dll --target "dotnet" --targetargs "test --no-bulid"
    ```
@@ -50,7 +50,7 @@ If everything is done correctly you will have such kind of report
 
 If you want to have more accurate numbers you will probably need to exclude parts of the code that don't need to be covered by tests.
 There are two ways of doing that:
-1. Add attribute 
+1. Add attribute
    `[ExcludeFromCodeCoverage]`
 2. Add a statement to the script at step 3
    `--exclude "[*]CharlieBackend.Panel*"`
