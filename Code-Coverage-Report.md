@@ -15,5 +15,34 @@
    ```
    `coverlet WhatBackend\CharlieBackend.Api\bin\Debug\netcoreapp3.1\CharlieBackend.Api.dll --target "dotnet" --targetargs "test --no-bulid"`
    ```
+You will see this kind of output in your Developer PowerShell window
 
 ![test](https://github.com/maksymiu4e/pictures/blob/main/Screenshot%202021-10-08%20152827.png)
+
+# Report 2
+
+**More detailed report with a full overview about code coverage**
+
+For some cases basic numbers may be enough for you but if you want to have more detailed information to find out whіch methods are covered you need to perform a few additional steps.
+
+4. Add NuGet package to your Test project
+
+   `coverlet.collector`
+5. Create report xml file
+
+   `dotnet test --collect:"XPlat Code Coverage"`
+6. Install tool reportGenerator
+
+   `dotnet tool install -g dotnet-reportgenerator-globaltool`
+7. Convert your report from xml to HTML
+   ```
+   `reportgenerator -reports:"route to xml report (generated at step 5)" -targetdir:"coverageresults" -reporttypes:Html`
+   ```
+   e.g.
+   ```
+   `reportgenerator -reports:"C:\Users\maksy\source\repos\WhatBackend\CharlieBackend.Api.UnitTes\TestResults\f904c22b-d1a5-4473-8c08-3bf1f0b2b440\coverage.cobertura.xml" -targetdir:"coverageresults" -reporttypes:Html`
+   ```
+8. Go To coverageresults folder and open Index.html
+If everything is done correctly you will have such kind of report
+
+![test](https://github.com/maksymiu4e/pictures/blob/main/report%202.png)
