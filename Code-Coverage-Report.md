@@ -46,7 +46,7 @@ For some cases basic numbers may be enough for you but if you want to have more 
 If everything is done correctly you will have such kind of report
 
 ![test](https://github.com/maksymiu4e/pictures/blob/main/report%202.png)
-# How to exclude thingsfrom report
+# How to exclude things from report
 
 If you want to have more accurate numbers you will probably need to exclude parts of the code that don't need to be covered by tests.
 There are two ways of doing that:
