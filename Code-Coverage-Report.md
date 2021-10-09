@@ -9,11 +9,11 @@
    `dotnet build`
 3. Create report
    ```
-   `coverlet  route to the main project dll --target "dotnet" --targetargs "test --no-bulid"`
+   coverlet  route to the main project dll --target "dotnet" --targetargs "test --no-bulid"
    ```
    e.g.
    ```
-   `coverlet WhatBackend\CharlieBackend.Api\bin\Debug\netcoreapp3.1\CharlieBackend.Api.dll --target "dotnet" --targetargs "test --no-bulid"`
+   coverlet WhatBackend\CharlieBackend.Api\bin\Debug\netcoreapp3.1\CharlieBackend.Api.dll --target "dotnet" --targetargs "test --no-bulid"
    ```
 You will see this kind of output in your Developer PowerShell window
 
@@ -31,16 +31,16 @@ For some cases basic numbers may be enough for you but if you want to have more 
 5. Create report xml file
 
    `dotnet test --collect:"XPlat Code Coverage"`
-6. Install tool reportGenerator
+6. Install tool reportgenerator
 
    `dotnet tool install -g dotnet-reportgenerator-globaltool`
-7. Convert your report from xml to HTML
+7. Convert your report from xml to html
    ```
-   `reportgenerator -reports:"route to xml report (generated at step 5)" -targetdir:"coverageresults" -reporttypes:Html`
+   reportgenerator -reports:"route to xml report (generated at step 5)" -targetdir:"coverageresults" -reporttypes:Html
    ```
    e.g.
    ```
-   `reportgenerator -reports:"C:\Users\maksy\source\repos\WhatBackend\CharlieBackend.Api.UnitTes\TestResults\f904c22b-d1a5-4473-8c08-3bf1f0b2b440\coverage.cobertura.xml" -targetdir:"coverageresults" -reporttypes:Html`
+   reportgenerator -reports:"C:\Users\maksy\source\repos\WhatBackend\CharlieBackend.Api.UnitTes\TestResults\f904c22b-d1a5-4473-8c08-3bf1f0b2b440\coverage.cobertura.xml" -targetdir:"coverageresults" -reporttypes:Html
    ```
 8. Go To coverageresults folder and open Index.html
 If everything is done correctly you will have such kind of report
