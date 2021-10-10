@@ -1,5 +1,7 @@
 # Report 1 (Simple)
-## How to create
+ **How to create**
+***
+
 **Simple report to have basic numbers about code coverage**
 1. Use PowerShell to install Coverlet Console
 
@@ -20,7 +22,9 @@ You will see this kind of output in your Developer PowerShell window
 ![test](https://github.com/maksymiu4e/pictures/blob/main/Screenshot%202021-10-08%20152827.png)
 
 # Report 2 (Detailed)
-## How to create
+ **How to create**
+***
+
 **More detailed report with a full overview about code coverage**
 
 For some cases basic numbers may be enough. However, if you want to have more detailed information to find out whіch methods are covered you need to perform a few additional steps.
