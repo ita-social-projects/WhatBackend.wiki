@@ -18,61 +18,61 @@
 ## accounts
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`POST /api/accounts/auth` | + | + | + | + | +
-`PUT /api/accounts/role/grant` |  |  |  | + |
-`PUT /api/accounts/role/revoke` |  |  |  | + |
-`POST /api/accounts/reg` | + | + | + | + | +
-`GET /api/accounts` |  |  |  | + |
-`GET /api/accounts/NotAssigned` |  |  | + | + |
-`PUT /api/accounts/password` | + | + | + | + |
-`POST /api/accounts/password/forgot` | + | + | + | + | +
-`POST /api/accounts/password/reset/{guid}` | + | + | + | + | +
+`POST /api/v2/accounts/auth` | + | + | + | + | +
+`PUT /api/v2/accounts/role/grant` |  |  |  | + |
+`PUT /api/v2/accounts/role/revoke` |  |  |  | + |
+`POST /api/v2/accounts/reg` | + | + | + | + | +
+`GET /api/v2/accounts` |  |  |  | + |
+`GET /api/v2/accounts/NotAssigned` |  |  | + | + |
+`PUT /api/v2/accounts/password` | + | + | + | + |
+`POST /api/v2/accounts/password/forgot` | + | + | + | + | +
+`POST /api/v2/accounts/password/reset/{guid}` | + | + | + | + | +
  
 ---
 ## attachments
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`POST /api/attachments` | + | + | + | + |
-`POST /api/attachments/attachments` | + | + | + | + |
-`GET /api/attachments/{attachmentId}` | + | + | + | + |
-`DELETE /api/attachments/{attachmentId}` | + | + | + | + |
+`POST /api/v2/attachments` | + | + | + | + |
+`POST /api/v2/attachments/attachments` | + | + | + | + |
+`GET /api/v2/attachments/{attachmentId}` | + | + | + | + |
+`DELETE /api/v2/attachments/{attachmentId}` | + | + | + | + |
 
 ---
 ## courses
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`POST /api/courses` |  |  | + | + |
-`GET /api/courses/isActive` | + | + | + | + |
-`PUT /api/courses/{id}` |  |  | + | + |
-`DELETE /api/courses/{id}` |  |  | + | + |
-`PATCH /api/courses/{id}` |  |  | + | + |
+`POST /api/v2/courses` |  |  | + | + |
+`GET /api/v2/courses/isActive` | + | + | + | + |
+`PUT /api/v2/courses/{id}` |  |  | + | + |
+`DELETE /api/v2/courses/{id}` |  |  | + | + |
+`PATCH /api/v2/courses/{id}` |  |  | + | + |
 
 ---
 ## dashboard
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`POST /api/dashboard/studentsClassbook` |  | + | + | + |
-`POST /api/dashboard/studentsResults` |  | + | + | + |
-`POST /api/dashboard/studentClassbook/{studentId}` | + | + | + | + |
-`POST /api/dashboard/studentResults/{studentId}` | + | + | + | + |
-`POST /api/dashboard/studentGroupResults/{courseId}` |  | + | + | + |
+`POST /api/v2/dashboard/studentsClassbook` |  | + | + | + |
+`POST /api/v2/dashboard/studentsResults` |  | + | + | + |
+`POST /api/v2/dashboard/studentClassbook/{studentId}` | + | + | + | + |
+`POST /api/v2/dashboard/studentResults/{studentId}` | + | + | + | + |
+`POST /api/v2/dashboard/studentGroupResults/{courseId}` |  | + | + | + |
 
 ---
 ## events
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`GET /api/events/{id}` |  | + | + | + |
-`PUT /api/events/{id}` |  | + | + | + |
-`DELETE /api/events/{id}` | + | + | + | + |
-`PATCH /api/events/{id}` | + | + | + | + |
+`GET /api/v2/events/{id}` |  |   | + | + |
+`PUT /api/v2/events/{id}` |  | + | + | + |
+`DELETE /api/v2/events/{id}` | + | + | + | + |
+`PATCH /api/v2/events/{id}` | + | + | + | + |
 
 ---
 ## homeworks
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`POST /api/homeworks` |  | + |  | + |
-`GET /api/homeworks/{id}` | + | + |  | + |
-`PUT /api/homeworks/{id}` |  | + |  | + |
+`POST /api/v2/homeworks` |  | + |  | + |
+`GET /api/v2/homeworks/{id}` | + | + |  | + |
+`PUT /api/v2/homeworks/{id}` |  | + |  | + |
 
 ---
 ## homeworkstudent
