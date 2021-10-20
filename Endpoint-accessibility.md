@@ -57,6 +57,15 @@
 `POST /api/dashboard/studentGroupResults/{courseId}` |  | + | + | + |
 
 ---
+## events
+&#32; | Student | Mentor | Secretary | Admin | NotAssigned
+----- | :-----: | :----: | :-------: | :---: | :--:
+`GET /api/events/{id}` |  | + | + | + |
+`PUT /api/events/{id}` |  | + | + | + |
+`DELETE /api/dashboard/{id}` | + | + | + | + |
+`PATCH /api/dashboard/{id}` | + | + | + | + |
+
+---
 ## homeworks
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
