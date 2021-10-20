@@ -2,6 +2,7 @@
 - [attachments](#attachments)
 - [courses](#courses)
 - [dashboard](#dashboard)
+- [events](#events)
 - [homeworks](#homeworks)
 - [homeworkstudent](#homeworkstudent)
 - [imports](#imports)
@@ -62,8 +63,8 @@
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `GET /api/events/{id}` |  | + | + | + |
 `PUT /api/events/{id}` |  | + | + | + |
-`DELETE /api/dashboard/{id}` | + | + | + | + |
-`PATCH /api/dashboard/{id}` | + | + | + | + |
+`DELETE /api/events/{id}` | + | + | + | + |
+`PATCH /api/events/{id}` | + | + | + | + |
 
 ---
 ## homeworks
