@@ -1,6 +1,6 @@
 # Necessary steps
 1. Decide which table should have change logs.
-2. Make sure there is a column in this table, such as LastEditorID, to display who made the most recent changes. If not you should add it.
+2. Make sure there is a column in this table, such as UpdatedByAccountId, to display who made the most recent changes. If not you should add it.
 3. If you have added this column for logging, then you should implement this functionality in code.
 # The following steps must be performed in a separate script for logs to make logging optional.
 4. Create table for change logs (for example AccountsChanges for table Accounts). This table should contain columns "old" and "new" for all values that can be changed.
@@ -47,7 +47,7 @@ BEGIN
     `OldForgotTokenGenDate`, `NewForgotTokenGenDate`, `OldAvatarID`, `NewAvatarID`, `QueriedBy`)
     VALUES
     (NEW.`ID`, OLD.`Role`, NEW.`Role`, OLD.`FirstName`, NEW.`FirstName`, OLD.`LastName`, NEW.`LastName`, OLD.`Email`, NEW.`Email`, OLD.`PasswordHash`, NEW.`PasswordHash`, OLD.`Salt`, NEW.`Salt`, OLD.`IsActive`, NEW.`IsActive`, OLD.`ForgotPasswordToken`, NEW.`ForgotPasswordToken`, 
-    OLD.`ForgotTokenGenDate`, NEW.`ForgotTokenGenDate`, OLD.`AvatarID`, NEW.`AvatarID`, NEW.`LastEditorID`)
+    OLD.`ForgotTokenGenDate`, NEW.`ForgotTokenGenDate`, OLD.`AvatarID`, NEW.`AvatarID`, NEW.`UpdatedByAccountId`)
     ;
 END$$
 
