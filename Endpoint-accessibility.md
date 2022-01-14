@@ -164,11 +164,14 @@
 ## student_groups
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`POST /api/v2/student_groups` |  | + | + | + |
+`DELETE /api/v2/student_groups/{id}` |  | + | + | + |
 `PUT /api/v2/student_groups/{id}` |  | + | + | + |
-`GET /api/v2/student_groups` |  | + | + | + |
 `GET /api/v2/student_groups/{id}` |  | + | + | + |
+`GET /api/v2/student_groups/{id}/lessons` | + | + | + | + |
+`POST /api/v2/student_groups` |  | + | + | + |
+`GET /api/v2/student_groups` |  | + | + | + |
 `GET /api/v2/student_groups/{id}/homeworks` |  | + |  | + |
+`POST /api/v2/student_groups/merge` |  | + | + | + |
 
 ---
 ## students
