@@ -96,6 +96,7 @@
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `POST /api/v2/homeworkstudent` | + |  |  |  |
 `GET /api/v2/homeworkstudent` | + |  |  |  |
+`GET /api/v2/homeworkstudent/done` | + |  |  |  |
 `GET /api/v2/homeworkstudent/{homeworkId}` |  | + |  |  |
 `GET /api/v2/homeworkstudent/history/{homeworkStudentId}` |  | + | + | + |
 `PUT /api/v2/homeworkstudent/{id}` | + |  |  |  |
