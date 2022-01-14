@@ -142,6 +142,7 @@
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `POST /api/v2/schedules` |  |  | + | + |
 `GET /api/v2/schedules/{id}` |  |  | + | + |
+`GET /api/v2/schedules/detailed/{id}` |  |  | + | + |
 `POST /api/v2/schedules/events` | + | + | + | + |
 `PUT /api/v2/schedules/events/updateRange` |  |  | + | + |
 `PUT /api/v2/schedules/eventOccurrences/{eventOccurrenceID}` |  |  | + | + |
