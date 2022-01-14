@@ -45,7 +45,7 @@
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `POST /api/v2/courses` |  |  | + | + |
-`GET /api/v2/courses/isActive` | + | + | + | + |
+`GET /api/v2/courses` | + | + | + | + |
 `PUT /api/v2/courses/{id}` |  |  | + | + |
 `DELETE /api/v2/courses/{id}` |  |  | + | + |
 `PATCH /api/v2/courses/{id}` |  |  | + | + |
