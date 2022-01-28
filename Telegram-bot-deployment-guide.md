@@ -5,7 +5,7 @@
 4. Copy your personal authtoken from the second paragraph of this guide: [Connect your account](https://dashboard.ngrok.com/get-started/setup)
 5. Run the command `ngrok authtoken your_personal_authtoken` in ngrok console window
 # Telegram bot start
-1. Run the command `ngrok http https://localhost:44348 -host-header="localhost:44348"` in ngrok console window
+1. Run the command `ngrok http https://localhost:44348 -host-header="localhost:44348" -region=eu` in ngrok console window
 2. Place .env file in Telegram bot folder, where specify these variables:
 ```
 ConnectionStrings__DefaultConnection
