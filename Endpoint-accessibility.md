@@ -194,6 +194,6 @@
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `GET /api/v2/themes` |  | + | + | + |
-`POST /api/v2/themes` |  | + |  | + |
-`PUT /api/v2/themes/{themeId}` |  | + |  | + |
-`DELETE /api/v2/themes/{themeId}` |  | + |  | + |
+`POST /api/v2/themes` |  | + | + | + |
+`PUT /api/v2/themes/{themeId}` |  | + | + | + |
+`DELETE /api/v2/themes/{themeId}` |  | + | + | + |
