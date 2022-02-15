@@ -67,7 +67,7 @@
 `GET /api/v2/events/{id}` |  |  | + | + |
 `PUT /api/v2/events/{id}` |  |  | + | + |
 `DELETE /api/v2/events/{id}` |  |  | + | + |
-`Putch /api/v2/events/{id}` |  | + | + | + |
+`Patch /api/v2/events/{id}` |  | + | + | + |
 
 ---
 ## export
