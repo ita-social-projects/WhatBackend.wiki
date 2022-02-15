@@ -84,9 +84,9 @@
 ## homeworks
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`GET /api/v2/homeworks` |  |  | + | + |
+`GET /api/v2/homeworks` | + | + | + | + |
 `POST /api/v2/homeworks` |  | + |  | + |
-`GET /api/v2/homeworks/{id}` | + | + | + | + |
+`GET /api/v2/homeworks/{id}` | + |  | + | + |
 `PUT /api/v2/homeworks/{id}` |  | + |  | + |
 `GET /api/v2/homeworks/notdonehomework/{studentGroupId}` | + |  |  |  |
 `POST /api/v2/homeworks/getHomeworks` |  | + | + | + |
