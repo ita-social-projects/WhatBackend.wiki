@@ -78,6 +78,7 @@
 `POST /api/v2/exports/studentsClassbook/{studentId}` |   | + | + | + |
 `POST /api/v2/exports/studentsResults/{studentId}` | + | + | + | + |
 `POST /api/v2/exports/studentGroupResult/{courseId}` |  | + | + | + |
+`GET /api/v2/exports/studentsOfGroupList/{groupId}` |  | + | + | + |
 
 ---
 ## homeworks
