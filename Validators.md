@@ -1,4 +1,4 @@
-# AccountDTO
+## AccountDTO
 &#32; | Not Empty | Max Length | Min Length | Extra rule 
 ----- | :-----: | :----: | :-------: | :---: 
 `Email` | &#10003; | 50 | | The string contains an “@” sign which is not at the beginning or the end of the string
