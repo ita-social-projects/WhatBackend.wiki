@@ -9,12 +9,12 @@
 
 ## AttachmentDTO
 &#32; | Greater Than | Extra rule 
------ | :-----: | :----: 
-`MentorId` | 0 |
-`CourseId` | 0 |
-`GroupId` | 0 |
-`StudentAccountID` | 0 |
-`FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate 
+----- | :-----: | :----: | :----:
+`MentorId` | 0 | | 2
+`CourseId` | 0 | | 2
+`GroupId` | 0 | | 2
+`StudentAccountID` | 0 | | 2
+`FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate | 2022-03-21T16:54:02.854Z
 
 ## CourseDTO
 &#32; | Not Empty | Max Length
