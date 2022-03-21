@@ -7,7 +7,7 @@
 `LastName` | &#10003; | 30 | | | Baker
 `URL` | &#10003; | 200 | | |
 
-## AttachmentRequestDTO
+## AttachmentDTO
 &#32; | Greater Than | Extra rule 
 ----- | :-----: | :----: 
 `MentorId` | 0 |
