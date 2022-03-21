@@ -39,3 +39,8 @@
 ----- | :-----: | :----: | :----: | :----: | :----:
 `GroupId` | | 0 | | | 2
 `CourseId` | | 0 | | | 2
+`ThemeId` | | 0 | | | 2 
+`FinishDate` | Not null | | | FinishDate > StartDate or FinishDate = StartDate | 2022-03-22T16:54:02.854Z
+`TaskText` | &#10003; | | 65535 | | Explore a new topic
+`LessonId` | &#10003; | 0 | | | 2
+`AttachmentIds` | Not null | 0 | | | 2
