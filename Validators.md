@@ -14,9 +14,15 @@
 `CourseId` | 0 | | 2
 `GroupId` | 0 | | 2
 `StudentAccountID` | 0 | | 2
-`FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate | 2022-03-21T16:54:02.854Z
+`FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate | 2022-03-22T16:54:02.854Z
 
 ## CourseDTO
 &#32; | Not Empty | Max Length | Example
 ----- | :-----: | :----: | :----: 
 `Name` | &#10003; | 100 | Programming for IoT
+
+## DashboardDto
+&#32; | Not Empty | Greater Than | Extra rule | Example
+----- | :-----: | :----: | :----: | :----:
+`StartDate` | &#10003; | | | 2022-03-21T16:54:02.854Z
+`FinishDate` | &#10003; | | FinishDate > StartDate or FinishDate = StartDate | 2022-03-22T16:54:02.854Z
