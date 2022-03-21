@@ -26,3 +26,6 @@
 ----- | :-----: | :----: | :----: | :----:
 `StartDate` | &#10003; | | | 2022-03-21T16:54:02.854Z
 `FinishDate` | &#10003; | | FinishDate > StartDate or FinishDate = StartDate | 2022-03-22T16:54:02.854Z
+`IncludeAnalytics` | Not null | | | 1
+`CourseId` | | 0 | | 2
+`StudentGroupId` | | 0 | | 2
