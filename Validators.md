@@ -46,3 +46,9 @@
 `AttachmentIds` | Not null | 0 | | | 2
 
 ---
+## HomeworkStudentDto
+&#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
+----- | :-----: | :----: | :----: | :----: | :----:
+`HomeworkId` | &#10003; | 0 | | | 2
+`HomeworkText` | &#10003; | | 65535 | | Explore a new topic
+`IsSent` | | | | Must be true or false | true
