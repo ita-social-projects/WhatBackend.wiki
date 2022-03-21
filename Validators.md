@@ -8,8 +8,8 @@
 `URL` | &#10003; | 200 | | |
 
 ## AttachmentDTO
-&#32; | Greater Than | Extra rule 
------ | :-----: | :----: | :----:
+&#32; | Greater Than | Extra rule | Example
+----- | :-----: | :----: | :----: 
 `MentorId` | 0 | | 2
 `CourseId` | 0 | | 2
 `GroupId` | 0 | | 2
