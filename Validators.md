@@ -17,6 +17,6 @@
 `FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate | 2022-03-21T16:54:02.854Z
 
 ## CourseDTO
-&#32; | Not Empty | Max Length
------ | :-----: | :----: 
-`Name` | &#10003; | 100
+&#32; | Not Empty | Max Length | Example
+----- | :-----: | :----: | :----: 
+`Name` | &#10003; | 100 | Programming for IoT
