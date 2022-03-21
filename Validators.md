@@ -7,6 +7,7 @@
 `LastName` | &#10003; | 30 | | | Baker
 `URL` | &#10003; | 200 | | |
 
+---
 ## AttachmentDTO
 &#32; | Greater Than | Extra rule | Example
 ----- | :-----: | :----: | :----: 
@@ -16,11 +17,13 @@
 `StudentAccountID` | 0 | | 2
 `FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate | 2022-03-22T16:54:02.854Z
 
+---
 ## CourseDTO
 &#32; | Not Empty | Max Length | Example
 ----- | :-----: | :----: | :----: 
 `Name` | &#10003; | 100 | Programming for IoT
 
+---
 ## DashboardDto
 &#32; | Not Empty | Greater Than | Extra rule | Example
 ----- | :-----: | :----: | :----: | :----:
