@@ -15,3 +15,8 @@
 `GroupId` | 0 |
 `StudentAccountID` | 0 |
 `FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate 
+
+## CourseDTO
+&#32; | Not Empty | Max Length
+----- | :-----: | :----: 
+`Name` | &#10003; | 100
