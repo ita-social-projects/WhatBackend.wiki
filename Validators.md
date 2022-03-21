@@ -52,3 +52,6 @@
 `HomeworkId` | &#10003; | 0 | | | 2
 `HomeworkText` | &#10003; | | 65535 | | Explore a new topic
 `IsSent` | | | | Must be true or false | true
+`AttachmentIds` | &#10003; | 0 | | | 2
+`StudentHomeworkId` | | 0 | | | 2
+`StudentMark` | | >=0 | | <=100 | 90
