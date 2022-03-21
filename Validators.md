@@ -32,3 +32,10 @@
 `IncludeAnalytics` | Not null | | | 1
 `CourseId` | | 0 | | 2
 `StudentGroupId` | | 0 | | 2
+
+---
+##HomeworkDto
+&#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
+----- | :-----: | :----: | :----: | :----: | :----:
+`GroupId` | | 0 | | | 2
+`CourseId` | | 0 | | | 2
