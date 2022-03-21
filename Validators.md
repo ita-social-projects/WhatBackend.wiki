@@ -6,3 +6,12 @@
 `FirstName` | &#10003; | 30 | |
 `LastName` | &#10003; | 30 | |
 `URL` | &#10003; | 200 | |
+
+## AttachmentRequestDTO
+&#32; | Greater Than | Extra rule 
+----- | :-----: | :----: 
+`MentorId` | 0 |
+`CourseId` | 0 |
+`GroupId` | 0 |
+`StudentAccountID` | 0 |
+`FinishDate` | Not null | FinishDate > StartDate or FinishDate = StartDate 
