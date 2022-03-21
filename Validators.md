@@ -34,7 +34,7 @@
 `StudentGroupId` | | 0 | | 2
 
 ---
-##HomeworkDto
+## HomeworkDto
 &#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
 ----- | :-----: | :----: | :----: | :----: | :----:
 `GroupId` | | 0 | | | 2
@@ -44,3 +44,5 @@
 `TaskText` | &#10003; | | 65535 | | Explore a new topic
 `LessonId` | &#10003; | 0 | | | 2
 `AttachmentIds` | Not null | 0 | | | 2
+
+---
