@@ -71,8 +71,17 @@
 ## MentorDto
 &#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
 ----- | :-----: | :----: | :----: | :----: | :----:
-Email | | | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | poll.baker@example.com
-FirstName | | | 30 | | Poll
-LastName | | | 30 | | Baker
-CourseIds | &#10003; | 0 | | | 2
-StudentGroupIds | &#10003; | 0 | | | 2
+`Email` | | | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | poll.baker@example.com
+`FirstName` | | | 30 | | Poll
+`LastName` | | | 30 | | Baker
+`CourseIds` | &#10003; | 0 | | | 2
+`StudentGroupIds` | &#10003; | 0 | | | 2
+
+---
+## ScheduledEventDTO
+&#32; | Greater Than | Extra rule | Example
+----- | :-----: | :----: | :----: 
+`StudentGroupId` | 0 | | 2
+`ThemeId` | 0 | | 2
+`MentorId` | 0 | | 2
+`EventEnd` | Not null | EventEnd > EventStart or EventEnd = EventStart | 2022-03-23T12:32:12.274Z
