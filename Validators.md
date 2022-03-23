@@ -56,6 +56,7 @@
 `StudentHomeworkId` | | 0 | | | 2
 `StudentMark` | | >=0 | | <=100 | 90
 
+---
 ## LessonDto
 &#32; | Not Empty | Greater Than | Max Length |  Example
 ----- | :-----: | :----: | :----: | :----: 
@@ -65,3 +66,13 @@
 `StudentGroupId` | &#10003; | 0 | | 2
 `LessonVisits` | Not null | | | |
 `LessonDate` | &#10003; | | | 2022-03-23T12:32:12.274Z
+
+---
+## MentorDto
+&#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
+----- | :-----: | :----: | :----: | :----: | :----:
+Email | | | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | poll.baker@example.com
+FirstName | | | 30 | | Poll
+LastName | | | 30 | | Baker
+CourseIds | &#10003; | 0 | | | 2
+StudentGroupIds | &#10003; | 0 | | | 2
