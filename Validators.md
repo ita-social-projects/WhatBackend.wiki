@@ -55,3 +55,13 @@
 `AttachmentIds` | &#10003; | 0 | | | 2
 `StudentHomeworkId` | | 0 | | | 2
 `StudentMark` | | >=0 | | <=100 | 90
+
+## LessonDto
+&#32; | Not Empty | Greater Than | Max Length |  Example
+----- | :-----: | :----: | :----: | :----: 
+`MentorId` | &#10003; | 0 | | 2
+`LessonId` | &#10003; | 0 | | 2
+`ThemeName` |  &#10003; | | 100 | C# Programming
+`StudentGroupId` | &#10003; | 0 | | 2
+`LessonVisits` | Not null | | | |
+`LessonDate` | &#10003; | | | |
