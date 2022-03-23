@@ -85,3 +85,24 @@
 `ThemeId` | 0 | | 2
 `MentorId` | 0 | | 2
 `EventEnd` | Not null | EventEnd > EventStart or EventEnd = EventStart | 2022-03-23T12:32:12.274Z
+
+---
+## ScheduledDTO
+&#32; | Not Empty | Greater Than | Extra rule | Example
+----- | :-----: | :----: | :----: | :----:
+`GroupID` | &#10003; | 0 | | 2
+`ThemeID` | | 0 | | 2
+`MentorID` | | 0 | | 2
+`StartDate` | &#10003; | | | 2022-03-22T12:32:12.274Z
+`FinishDate` | Not null | | FinishDate > StartDate or FinishDate = StartDate | 2022-03-23T12:32:12.274Z
+`Type` | Not null | | | 2
+`Interval` | &#10003; | 0 | | 2
+`DaysOfWeek` | Not null | | | 5
+`Dates` | | >=1 | <=31 | 28
+`CourseID` | | 0 | | 2
+StudentAccountID | | 0 | | 2
+`EventEnd` | Not null | | EventEnd > EventStart or EventEnd = EventStart | 2022-03-23T12:32:12.274Z
+`LessonStart` | &#10003; | | | 2022-03-22T12:32:12.274Z
+`LessonEnd` | Not null | | LessonEnd >LessonStart or LessonEnd = LessonStart | 2022-03-23T12:32:12.274Z
+`RepeatRate` | &#10003; | | | 2
+`DayNumber` | | >=1 | <=31 | 28
