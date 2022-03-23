@@ -64,4 +64,4 @@
 `ThemeName` |  &#10003; | | 100 | C# Programming
 `StudentGroupId` | &#10003; | 0 | | 2
 `LessonVisits` | Not null | | | |
-`LessonDate` | &#10003; | | | | 2022-03-23T12:32:12.274Z
+`LessonDate` | &#10003; | | | 2022-03-23T12:32:12.274Z
