@@ -114,3 +114,11 @@ StudentAccountID | | 0 | | 2
 `Email` | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | poll.baker@example.com
 `FirstName` | 30 | | Poll
 `LastName` | 30 | | Baker
+
+---
+## StudentDto
+&#32; | Max Length | Extra rule | Greater Than | Not Empty | Example
+----- | :-----: | :----: | :----: | :----: | :----: 
+`Email` | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | | | poll.baker@example.com
+`FirstName` | 30 | | | | Poll
+`LastName` | 30 | | | | Baker
