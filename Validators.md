@@ -149,4 +149,4 @@ StudentAccountID | | 0 | | 2
 `StudentId` | &#10003; | 0 | | | 2
 `StudentMark` | | <=0 | | >=100 | 90
 `Presence` | Not null | | | | 
-`Comment` | | | 1024 | | 
+`Comment` | | | 1024 | | Explore a new topic
