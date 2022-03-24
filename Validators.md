@@ -123,3 +123,15 @@ StudentAccountID | | 0 | | 2
 `FirstName` | 30 | | | | Poll
 `LastName` | 30 | | | | Baker
 `StudentGroupIds` | | | 0 | &#10003; | 2
+
+---
+## StudentGroupDto
+&#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
+----- | :-----: | :----: | :----: | :----: | :----:
+`Name` | &#10003; | | 100 | | SX-13
+`CourseId` | &#10003; | 0 | | | 2
+`StartDate` | &#10003; | | | | 2022-03-22T12:32:12.274Z
+`FinishDate` | Not null | | | FinishDate > StartDate or FinishDate = StartDate | 2022-03-23T12:32:12.274Z
+`StudentIds` | &#10003; | 0 | | | 2
+`MentorIds` | &#10003; | 0 | | | 2
+`Id` | &#10003; | 0 | | | 0
