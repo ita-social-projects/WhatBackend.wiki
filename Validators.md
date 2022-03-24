@@ -135,3 +135,18 @@ StudentAccountID | | 0 | | 2
 `StudentIds` | &#10003; | 0 | | | 2
 `MentorIds` | &#10003; | 0 | | | 2
 `Id` | &#10003; | 0 | | | 2
+
+---
+## ThemeDto
+&#32; | Not Empty | Max Length | Example
+----- | :-----: | :----: | :----: 
+`Name` | &#10003; | 100 | Drying of flowers
+
+---
+## VisitDto
+&#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
+----- | :-----: | :----: | :----: | :----: | :----:
+`StudentId` | &#10003; | 0 | | | 2
+`StudentMark` | | <=0 | | >=100 | 90
+`Presence` | Not null | | | | 
+`Comment` | | | 1024 | | 
