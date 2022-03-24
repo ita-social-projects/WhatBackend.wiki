@@ -106,3 +106,11 @@ StudentAccountID | | 0 | | 2
 `LessonEnd` | Not null | | LessonEnd >LessonStart or LessonEnd = LessonStart | 2022-03-23T12:32:12.274Z
 `RepeatRate` | &#10003; | | | 2
 `DayNumber` | | >=1 | <=31 | 28
+
+---
+## SecretaryDto
+&#32; | Max Length | Extra rule | Example
+----- | :-----: | :----: | :----: 
+`Email` | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | poll.baker@example.com
+`FirstName` | 30 | | Poll
+`LastName` | 30 | Baker
