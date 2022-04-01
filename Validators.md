@@ -1,8 +1,7 @@
 ## AccountDTO
 &#32; | Not Empty | Max Length | Min Length | Extra rule | Example
 ----- | :-----: | :----: | :-------: | :---: | :---:
-`Email` | &#10003; | 50 | | The string contains an “@” sign which is not at the beginning or the end of the string |
-✔️poll.baker@example.com
+`Email` | &#10003; | 50 | | The string contains an “@” sign which is not at the beginning or the end of the string |✔️poll.baker@example.com
 ❌poll.baker.example
 ❌@poll.baker.example
 ❌poll.baker.example@
