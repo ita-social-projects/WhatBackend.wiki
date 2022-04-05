@@ -169,7 +169,7 @@
 `PUT /api/v2/student_groups/{id}` |  | + | + | + |
 `GET /api/v2/student_groups/{id}` |  | + | + | + |
 `GET /api/v2/student_groups/{id}/lessons` | + | + | + | + |
-`POST /api/v2/student_groups` |  | + | + | + |
+`POST /api/v2/student_groups` |  |  | + | + |
 `GET /api/v2/student_groups` |  | + | + | + |
 `GET /api/v2/student_groups/{id}/homeworks` |  | + |  | + |
 `POST /api/v2/student_groups/merge` |  | + | + | + |
