@@ -21,7 +21,7 @@
 ## CourseDTO
 &#32; | Not Empty | Max Length | Example
 ----- | :-----: | :----: | :----: 
-`Name` | &#10003; | 100 | Programming for IoT
+`Name` | &#10003; | 100 | ✔️Programming for IoT
 
 ---
 ## DashboardDto
@@ -41,7 +41,7 @@
 `CourseId` | | 0 | | | ✔️2 ❌-3
 `ThemeId` | | 0 | | | ✔️2 ❌-3 
 `FinishDate` | Not null | | | FinishDate > StartDate or FinishDate = StartDate | 2022-03-22T16:54:02.854Z
-`TaskText` | &#10003; | | 65535 | | Explore a new topic
+`TaskText` | &#10003; | | 65535 | | ✔️Explore a new topic
 `LessonId` | &#10003; | 0 | | | ✔️2 ❌-3
 `AttachmentIds` | Not null | 0 | | | ✔️2 ❌-3
 
@@ -50,8 +50,8 @@
 &#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
 ----- | :-----: | :----: | :----: | :----: | :----:
 `HomeworkId` | &#10003; | 0 | | | ✔️2 ❌-3
-`HomeworkText` | &#10003; | | 65535 | | Explore a new topic
-`IsSent` | | | | Must be true or false | true
+`HomeworkText` | &#10003; | | 65535 | | ✔️Explore a new topic
+`IsSent` | | | | Must be true or false | ✔️true ❌word
 `AttachmentIds` | &#10003; | 0 | | | ✔️2 ❌-3
 `StudentHomeworkId` | | 0 | | | ✔️2 ❌-3
 `StudentMark` | | >=0 | | <=100 | ✔️90 ❌101
@@ -62,7 +62,7 @@
 ----- | :-----: | :----: | :----: | :----: 
 `MentorId` | &#10003; | 0 | | ✔️2 ❌-3
 `LessonId` | &#10003; | 0 | | ✔️2 ❌-3
-`ThemeName` |  &#10003; | | 100 | C# Programming
+`ThemeName` |  &#10003; | | 100 | ✔️C# Programming
 `StudentGroupId` | &#10003; | 0 | | ✔️2 ❌-3
 `LessonVisits` | Not null | | | |
 `LessonDate` | &#10003; | | | 2022-03-23T12:32:12.274Z
@@ -128,7 +128,7 @@ StudentAccountID | | 0 | | ✔️2 ❌-3
 ## StudentGroupDto
 &#32; | Not Empty | Greater Than | Max Length | Extra rule | Example
 ----- | :-----: | :----: | :----: | :----: | :----:
-`Name` | &#10003; | | 100 | | SX-13
+`Name` | &#10003; | | 100 | | ✔️SX-13
 `CourseId` | &#10003; | 0 | | | ✔️2 ❌-3
 `StartDate` | &#10003; | | | | 2022-03-22T12:32:12.274Z
 `FinishDate` | Not null | | | FinishDate > StartDate or FinishDate = StartDate | 2022-03-23T12:32:12.274Z
@@ -140,7 +140,7 @@ StudentAccountID | | 0 | | ✔️2 ❌-3
 ## ThemeDto
 &#32; | Not Empty | Max Length | Example
 ----- | :-----: | :----: | :----: 
-`Name` | &#10003; | 100 | Drying of flowers
+`Name` | &#10003; | 100 | ✔️Drying of flowers
 
 ---
 ## VisitDto
@@ -149,4 +149,4 @@ StudentAccountID | | 0 | | ✔️2 ❌-3
 `StudentId` | &#10003; | 0 | | | ✔️2 ❌-3
 `StudentMark` | | <=0 | | >=100 | ✔️90 ❌101
 `Presence` | Not null | | | | 
-`Comment` | | | 1024 | | Explore a new topic
+`Comment` | | | 1024 | | ✔️Explore a new topic
