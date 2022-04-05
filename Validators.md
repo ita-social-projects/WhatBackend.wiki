@@ -111,17 +111,17 @@ StudentAccountID | | 0 | | 2
 ## SecretaryDto
 &#32; | Max Length | Extra rule | Example
 ----- | :-----: | :----: | :----: 
-`Email` | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | poll.baker@example.com
-`FirstName` | 30 | | Poll
-`LastName` | 30 | | Baker
+`Email` | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | ✔️poll.baker@example.com ❌poll.baker.example ❌@poll.baker.example ❌poll.baker.example@
+`FirstName` | 30 | | ✔️Poll ✔️Вася
+`LastName` | 30 | | ✔️Baker ✔️Петров
 
 ---
 ## StudentDto
 &#32; | Max Length | Extra rule | Greater Than | Not Empty | Example
 ----- | :-----: | :----: | :----: | :----: | :----: 
-`Email` | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | | | poll.baker@example.com
-`FirstName` | 30 | | | | Poll
-`LastName` | 30 | | | | Baker
+`Email` | 50 | The string contains an “@” sign which is not at the beginning or the end of the string | | | ✔️poll.baker@example.com ❌poll.baker.example ❌@poll.baker.example ❌poll.baker.example@
+`FirstName` | 30 | | | | ✔️Poll ✔️Вася
+`LastName` | 30 | | | | ✔️Baker ✔️Петров
 `StudentGroupIds` | | | 0 | &#10003; | 2
 
 ---
