@@ -127,7 +127,7 @@
 ----- | :-----: | :----: | :-------: | :---: | :--:
 `POST /api/v2/mentors/{accountId}` |  |  | + | + |
 `POST /api/v2/mentors/lessons` |  | + |  |  |
-`GET /api/v2/mentors/active` |  | + | + | + |
+`GET /api/v2/mentors/active` | + | + | + | + |
 `GET /api/v2/mentors/{id}` |  | + | + | + |
 `DELETE /api/v2/mentors/{id}` |  |  | + | + |
 `PATCH /api/v2/mentors/{id}` |  |  | + | + |
@@ -147,7 +147,7 @@
 `POST /api/v2/schedules/events` | + | + | + | + |
 `PUT /api/v2/schedules/events/updateRange` |  |  | + | + |
 `PUT /api/v2/schedules/eventOccurrences/{eventOccurrenceID}` |  |  | + | + |
-`GET /api/v2/schedules/event-occurrences` |  |  | + | + |
+`GET /api/v2/schedules/event-occurrences` | + |  | + | + |
 `DELETE /api/v2/schedules/{eventOccurrenceID}` |  |  | + | + |
 
 ---
@@ -170,7 +170,7 @@
 `GET /api/v2/student_groups/{id}` |  | + | + | + |
 `GET /api/v2/student_groups/{id}/lessons` | + | + | + | + |
 `POST /api/v2/student_groups` |  |  | + | + |
-`GET /api/v2/student_groups` |  | + | + | + |
+`GET /api/v2/student_groups` | + | + | + | + |
 `GET /api/v2/student_groups/{id}/homeworks` |  | + |  | + |
 `POST /api/v2/student_groups/merge` |  | + | + | + |
 
@@ -184,7 +184,7 @@
 `PATCH /api/v2/students/{id}` |  | + | + | + |
 `GET /api/v2/students` |  | + | + | + |
 `GET /api/v2/students/{id}/lessons` | + | + | + | + |
-`GET /api/v2/students/active` |  | + | + | + |
+`GET /api/v2/students/active` | + | + | + | + |
 `GET /api/v2/students/{id}/groups` | + | + | + | + |
 `PUT /api/v2/students/{studentId}` |  |  | + | + |
 `POST /api/v2/students/lessons` | + |  |  |  |
@@ -193,7 +193,7 @@
 ## themes
 &#32; | Student | Mentor | Secretary | Admin | NotAssigned
 ----- | :-----: | :----: | :-------: | :---: | :--:
-`GET /api/v2/themes` |  | + | + | + |
+`GET /api/v2/themes` | + | + | + | + |
 `POST /api/v2/themes` |  | + | + | + |
 `PUT /api/v2/themes/{themeId}` |  | + | + | + |
 `DELETE /api/v2/themes/{themeId}` |  | + | + | + |
