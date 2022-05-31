@@ -184,7 +184,7 @@
 `PATCH /api/v2/students/{id}` |  | + | + | + |
 `GET /api/v2/students` |  | + | + | + |
 `GET /api/v2/students/{id}/lessons` | + | + | + | + |
-`GET /api/v2/students/active` | + | + | + | + |
+`GET /api/v2/students/active` |  | + | + | + |
 `GET /api/v2/students/{id}/groups` | + | + | + | + |
 `PUT /api/v2/students/{studentId}` |  |  | + | + |
 `POST /api/v2/students/lessons` | + |  |  |  |
